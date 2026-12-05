@@ -1,0 +1,6 @@
+{
+  "name": "Agro Student",
+  "description": "Agriculture student companion with Class 10-12 Board Papers across Indian state boards, B.Sc Ag notes, Mandi Bhav, AI Crop Doctor, and Sarkari Yojana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
